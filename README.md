@@ -4,6 +4,8 @@
 
 I'm a physicist working in applied AI. I evaluate language models and automate workflows. One question I keep coming back to is **when should a system stop and ask someone to check its work?**
 
+[Explore my portfolio](https://lfgcg27.github.io/) · [Download my CV in Spanish](https://lfgcg27.github.io/recursos/Luis-Flores-Godoy-CV.pdf)
+
 ## Inference Lab
 
 **Two settings scored 22/24. Did they get the same questions right?**
@@ -12,6 +14,8 @@ I requested the same model in Codex at medium and high reasoning effort and used
 
 Built with Python, SQLite and JavaScript.
 
+[Try Inference Lab](https://lfgcg27.github.io/lab/) · [View code and tests](https://github.com/lfgcg27/inference-lab)
+
 ## OrderLens
 
 **How did €60 in sales become €100 in a report?**
@@ -19,6 +23,8 @@ Built with Python, SQLite and JavaScript.
 I traced the extra €40 to a SQL join. In a fictional stationery shop, two orders each matched multiple rows in the sales channel table. I reconciled the figures at the order level, keeping the €60 total intact and flagging €35 for channel review.
 
 The Python demo expects two pages of orders. If the second page is still unavailable after a retry, it withholds the total. The examples use synthetic data and run locally with SQLite.
+
+[Explore the sales report](https://lfgcg27.github.io/#proyecto/orderlens) · [View code and tests](https://github.com/lfgcg27/orderlens)
 
 ---
 
