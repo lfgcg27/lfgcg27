@@ -26,6 +26,16 @@ The Python demo expects two pages of orders. If the second page is still unavail
 
 [Explore the sales report](https://lfgcg27.github.io/#proyecto/orderlens) · [View code and tests](https://github.com/lfgcg27/orderlens)
 
+## Alfred
+
+**The inbox hasn't replied. Would you send the message again?**
+
+I designed a personal assistant to adapt to different requests. Explore when it needs context, when a second reviewer helps and when a decision belongs to a person.
+
+The Python and SQLite exercise recovers a missing calendar page and follows a message through a simulated inbox. You can compare what the sender knows with what the inbox actually recorded.
+
+[Explore the assistant](https://lfgcg27.github.io/#proyecto/alfred) · [View the architecture, code and tests](https://github.com/lfgcg27/alfred-assistant-design)
+
 ---
 
 I chose which errors to compare and when to flag an order for review. I used AI to help prepare test cases, write code and check the results.
