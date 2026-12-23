@@ -4,7 +4,7 @@
 
 I'm a physicist working in applied AI. I evaluate language models and automate workflows. One question I keep coming back to is **when should a system stop and ask someone to check its work?**
 
-[Explore my portfolio](https://lfgcg27.github.io/) · [Download my CV in Spanish](https://lfgcg27.github.io/recursos/Luis-Flores-Godoy-CV.pdf)
+[English portfolio](https://lfgcg27.github.io/en/) · [English CV](https://lfgcg27.github.io/recursos/Luis-Flores-Godoy-CV-EN.pdf) · [Portfolio en español](https://lfgcg27.github.io/) · [Download my CV in Spanish](https://lfgcg27.github.io/recursos/Luis-Flores-Godoy-CV.pdf)
 
 ## Inference Lab
 
@@ -14,7 +14,7 @@ I requested the same model in Codex at medium and high reasoning effort and used
 
 Built with Python, SQLite and JavaScript.
 
-[Try Inference Lab](https://lfgcg27.github.io/lab/) · [View code and tests](https://github.com/lfgcg27/inference-lab)
+[Try Inference Lab](https://lfgcg27.github.io/lab/en.html#ejemplo) · [View code and tests](https://github.com/lfgcg27/inference-lab)
 
 ## OrderLens
 
@@ -24,7 +24,7 @@ I traced the extra €40 to a SQL join. In a fictional stationery shop, two orde
 
 The Python demo expects two pages of orders. If the second page is still unavailable after a retry, it withholds the total. The examples use synthetic data and run locally with SQLite.
 
-[Explore the sales report](https://lfgcg27.github.io/#proyecto/orderlens) · [View code and tests](https://github.com/lfgcg27/orderlens)
+[Explore the sales report](https://lfgcg27.github.io/en/#proyecto/orderlens) · [View code and tests](https://github.com/lfgcg27/orderlens)
 
 ## Alfred
 
@@ -34,7 +34,7 @@ I designed a personal assistant to adapt to different requests. Explore when it 
 
 The Python and SQLite exercise recovers a missing calendar page and follows a message through a simulated inbox. You can compare what the sender knows with what the inbox actually recorded.
 
-[Explore the assistant](https://lfgcg27.github.io/#proyecto/alfred) · [View the architecture, code and tests](https://github.com/lfgcg27/alfred-assistant-design)
+[Explore the assistant](https://lfgcg27.github.io/en/#proyecto/alfred) · [View the architecture, code and tests](https://github.com/lfgcg27/alfred-assistant-design)
 
 ---
 
